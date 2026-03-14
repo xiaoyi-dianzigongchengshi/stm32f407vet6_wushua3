@@ -1,0 +1,227 @@
+
+=================================================== keil-build-viewer v1.6 ==================================================
+ 
+[Search keil project] 1 item(s)
+	D:\danpianjiruanjian\stm32hal\stm32f407vet6_butnanjian\f407vet6_moban\MDK-ARM\f407vet6_moban.uvprojx
+
+[User input] 
+[Current folder] D:\danpianjiruanjian\stm32hal\stm32f407vet6_butnanjian\f407vet6_moban\MDK-ARM
+[Encoding] 936
+[Keil project path] D:\danpianjiruanjian\stm32hal\stm32f407vet6_butnanjian\f407vet6_moban\MDK-ARM\f407vet6_moban.uvprojx
+[Keil project name] f407vet6_moban.uvprojx
+[Is keil v4] 0
+[target name] f407vet6_moban
+[final target name] f407vet6_moban
+
+[Device] STM32F407VETx
+[Target name] 
+[Output name] f407vet6_moban
+[Output path] .\
+[Listing path] .\
+[Is has pack] 1
+[Is enbale LTO] 0
+[Is has user library] 0
+[Is custom scatter file] 0
+
+[f407vet6_moban.uvprojx]  [f407vet6_moban]  [STM32F407VETx]  [LTO disable]
+ 
+[memory info]
+[name] IRAM [base addr] 0x20000000 [size] 0x0001C000 [type] 1 [off-chip] 0 [is pack] 1 [ID] 2 
+[name] IRAM2 [base addr] 0x2001C000 [size] 0x00004000 [type] 1 [off-chip] 0 [is pack] 1 [ID] 3 
+[name] IROM [base addr] 0x08000000 [size] 0x00080000 [type] 2 [off-chip] 0 [is pack] 1 [ID] 4 
+
+
+[map file path] D:\danpianjiruanjian\stm32hal\stm32f407vet6_butnanjian\f407vet6_moban\MDK-ARM\f407vet6_moban.map
+
+[region info]
+[load region] LR_IROM1
+	[execution region] ER_IROM1, 0x08000000, 0x00080000, 0x000046E4 [memory type] 2 [memory ID] 4
+
+	[execution region] RW_IRAM1, 0x20000000, 0x0001C000, 0x00000B70 [memory type] 1 [memory ID] 2
+		[ZI block] addr: 0x200000AC, size: 0x00000AC4 (2756)
+
+	[execution region] RW_IRAM2, 0x2001C000, 0x00004000, 0x00000000 [memory type] 1 [memory ID] 3
+
+
+[object name max length] 30
+[object path max length] 65
+
+[object in map file]
+[object name] ebtn.o                          [path] ..\hardware\ebtn\ebtn.c
+[object name] ebtn_app.o                      [path] ..\app\ebtn_app.c
+[object name] gpio.o                          [path] ../Core/Src/gpio.c
+[object name] i2c.o                           [path] ../Core/Src/i2c.c
+[object name] led_app.o                       [path] ..\app\led_app.c
+[object name] main.o                          [path] ../Core/Src/main.c
+[object name] mui_u8g2.o                      [path] ..\hardware\u8g2\mui_u8g2.c
+[object name] oled_app.o                      [path] ..\app\oled_app.c
+[object name] scheduler.o                     [path] ..\hardware\task_basic\scheduler.c
+[object name] startup_stm32f407xx.o           [path] startup_stm32f407xx.s
+[object name] stm32f4xx_hal.o                 [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c
+[object name] stm32f4xx_hal_cortex.o          [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c
+[object name] stm32f4xx_hal_dma.o             [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c
+[object name] stm32f4xx_hal_gpio.o            [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c
+[object name] stm32f4xx_hal_i2c.o             [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c
+[object name] stm32f4xx_hal_msp.o             [path] ../Core/Src/stm32f4xx_hal_msp.c
+[object name] stm32f4xx_hal_rcc.o             [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c
+[object name] stm32f4xx_hal_uart.o            [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c
+[object name] stm32f4xx_it.o                  [path] ../Core/Src/stm32f4xx_it.c
+[object name] system_stm32f4xx.o              [path] ../Core/Src/system_stm32f4xx.c
+[object name] u8g2_buffer.o                   [path] ..\hardware\u8g2\u8g2_buffer.c
+[object name] u8g2_circle.o                   [path] ..\hardware\u8g2\u8g2_circle.c
+[object name] u8g2_d_memory.o                 [path] ..\hardware\u8g2\u8g2_d_memory.c
+[object name] u8g2_d_setup.o                  [path] ..\hardware\u8g2\u8g2_d_setup.c
+[object name] u8g2_font.o                     [path] ..\hardware\u8g2\u8g2_font.c
+[object name] u8g2_fonts.o                    [path] ..\hardware\u8g2\u8g2_fonts.c
+[object name] u8g2_hvline.o                   [path] ..\hardware\u8g2\u8g2_hvline.c
+[object name] u8g2_intersection.o             [path] ..\hardware\u8g2\u8g2_intersection.c
+[object name] u8g2_ll_hvline.o                [path] ..\hardware\u8g2\u8g2_ll_hvline.c
+[object name] u8g2_setup.o                    [path] ..\hardware\u8g2\u8g2_setup.c
+[object name] u8x8_8x8.o                      [path] ..\hardware\u8g2\u8x8_8x8.c
+[object name] u8x8_byte.o                     [path] ..\hardware\u8g2\u8x8_byte.c
+[object name] u8x8_cad.o                      [path] ..\hardware\u8g2\u8x8_cad.c
+[object name] u8x8_d_ssd1306_128x64_noname.o  [path] ..\hardware\u8g2\u8x8_d_ssd1306_128x64_noname.c
+[object name] u8x8_display.o                  [path] ..\hardware\u8g2\u8x8_display.c
+[object name] u8x8_gpio.o                     [path] ..\hardware\u8g2\u8x8_gpio.c
+[object name] u8x8_setup.o                    [path] ..\hardware\u8g2\u8x8_setup.c
+[object name] uart_app.o                      [path] ..\app\uart_app.c
+[object name] usart.o                         [path] ../Core/Src/usart.c
+
+[file path in keil project]
+[old name] startup_stm32f407xx.s           [type] 1   [path] startup_stm32f407xx.s
+[old name] main.c                          [type] 1   [path] ../Core/Src/main.c
+[old name] gpio.c                          [type] 1   [path] ../Core/Src/gpio.c
+[old name] i2c.c                           [type] 1   [path] ../Core/Src/i2c.c
+[old name] usart.c                         [type] 1   [path] ../Core/Src/usart.c
+[old name] stm32f4xx_it.c                  [type] 1   [path] ../Core/Src/stm32f4xx_it.c
+[old name] stm32f4xx_hal_msp.c             [type] 1   [path] ../Core/Src/stm32f4xx_hal_msp.c
+[old name] stm32f4xx_hal_i2c.c             [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c
+[old name] stm32f4xx_hal_i2c_ex.c          [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c
+[old name] stm32f4xx_hal_rcc.c             [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c
+[old name] stm32f4xx_hal_rcc_ex.c          [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c
+[old name] stm32f4xx_hal_flash.c           [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c
+[old name] stm32f4xx_hal_flash_ex.c        [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c
+[old name] stm32f4xx_hal_flash_ramfunc.c   [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c
+[old name] stm32f4xx_hal_gpio.c            [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c
+[old name] stm32f4xx_hal_dma_ex.c          [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c
+[old name] stm32f4xx_hal_dma.c             [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c
+[old name] stm32f4xx_hal_pwr.c             [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c
+[old name] stm32f4xx_hal_pwr_ex.c          [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c
+[old name] stm32f4xx_hal_cortex.c          [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c
+[old name] stm32f4xx_hal.c                 [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c
+[old name] stm32f4xx_hal_exti.c            [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c
+[old name] stm32f4xx_hal_uart.c            [type] 1   [path] ../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c
+[old name] system_stm32f4xx.c              [type] 1   [path] ../Core/Src/system_stm32f4xx.c
+[old name] scheduler.c                     [type] 1   [path] ..\hardware\task_basic\scheduler.c
+[old name] led_app.c                       [type] 1   [path] ..\app\led_app.c
+[old name] uart_app.c                      [type] 1   [path] ..\app\uart_app.c
+[old name] oled_app.c                      [type] 1   [path] ..\app\oled_app.c
+[old name] key_app.c                       [type] 1   [path] ..\app\key_app.c
+[old name] esp01s_app.c                    [type] 1   [path] ..\app\esp01s_app.c
+[old name] ebtn_app.c                      [type] 1   [path] ..\app\ebtn_app.c
+[old name] mui.c                           [type] 1   [path] ..\hardware\u8g2\mui.c
+[old name] mui_u8g2.c                      [type] 1   [path] ..\hardware\u8g2\mui_u8g2.c
+[old name] u8g2_bitmap.c                   [type] 1   [path] ..\hardware\u8g2\u8g2_bitmap.c
+[old name] u8g2_box.c                      [type] 1   [path] ..\hardware\u8g2\u8g2_box.c
+[old name] u8g2_buffer.c                   [type] 1   [path] ..\hardware\u8g2\u8g2_buffer.c
+[old name] u8g2_button.c                   [type] 1   [path] ..\hardware\u8g2\u8g2_button.c
+[old name] u8g2_circle.c                   [type] 1   [path] ..\hardware\u8g2\u8g2_circle.c
+[old name] u8g2_cleardisplay.c             [type] 1   [path] ..\hardware\u8g2\u8g2_cleardisplay.c
+[old name] u8g2_d_memory.c                 [type] 1   [path] ..\hardware\u8g2\u8g2_d_memory.c
+[old name] u8g2_d_setup.c                  [type] 1   [path] ..\hardware\u8g2\u8g2_d_setup.c
+[old name] u8g2_font.c                     [type] 1   [path] ..\hardware\u8g2\u8g2_font.c
+[old name] u8g2_fonts.c                    [type] 1   [path] ..\hardware\u8g2\u8g2_fonts.c
+[old name] u8g2_hvline.c                   [type] 1   [path] ..\hardware\u8g2\u8g2_hvline.c
+[old name] u8g2_input_value.c              [type] 1   [path] ..\hardware\u8g2\u8g2_input_value.c
+[old name] u8g2_intersection.c             [type] 1   [path] ..\hardware\u8g2\u8g2_intersection.c
+[old name] u8g2_kerning.c                  [type] 1   [path] ..\hardware\u8g2\u8g2_kerning.c
+[old name] u8g2_line.c                     [type] 1   [path] ..\hardware\u8g2\u8g2_line.c
+[old name] u8g2_ll_hvline.c                [type] 1   [path] ..\hardware\u8g2\u8g2_ll_hvline.c
+[old name] u8g2_message.c                  [type] 1   [path] ..\hardware\u8g2\u8g2_message.c
+[old name] u8g2_polygon.c                  [type] 1   [path] ..\hardware\u8g2\u8g2_polygon.c
+[old name] u8g2_selection_list.c           [type] 1   [path] ..\hardware\u8g2\u8g2_selection_list.c
+[old name] u8g2_setup.c                    [type] 1   [path] ..\hardware\u8g2\u8g2_setup.c
+[old name] u8log.c                         [type] 1   [path] ..\hardware\u8g2\u8log.c
+[old name] u8log_u8g2.c                    [type] 1   [path] ..\hardware\u8g2\u8log_u8g2.c
+[old name] u8log_u8x8.c                    [type] 1   [path] ..\hardware\u8g2\u8log_u8x8.c
+[old name] u8x8_8x8.c                      [type] 1   [path] ..\hardware\u8g2\u8x8_8x8.c
+[old name] u8x8_byte.c                     [type] 1   [path] ..\hardware\u8g2\u8x8_byte.c
+[old name] u8x8_cad.c                      [type] 1   [path] ..\hardware\u8g2\u8x8_cad.c
+[old name] u8x8_capture.c                  [type] 1   [path] ..\hardware\u8g2\u8x8_capture.c
+[old name] u8x8_d_ssd1306_128x64_noname.c  [type] 1   [path] ..\hardware\u8g2\u8x8_d_ssd1306_128x64_noname.c
+[old name] u8x8_debounce.c                 [type] 1   [path] ..\hardware\u8g2\u8x8_debounce.c
+[old name] u8x8_display.c                  [type] 1   [path] ..\hardware\u8g2\u8x8_display.c
+[old name] u8x8_fonts.c                    [type] 1   [path] ..\hardware\u8g2\u8x8_fonts.c
+[old name] u8x8_gpio.c                     [type] 1   [path] ..\hardware\u8g2\u8x8_gpio.c
+[old name] u8x8_input_value.c              [type] 1   [path] ..\hardware\u8g2\u8x8_input_value.c
+[old name] u8x8_message.c                  [type] 1   [path] ..\hardware\u8g2\u8x8_message.c
+[old name] u8x8_selection_list.c           [type] 1   [path] ..\hardware\u8g2\u8x8_selection_list.c
+[old name] u8x8_setup.c                    [type] 1   [path] ..\hardware\u8g2\u8x8_setup.c
+[old name] u8x8_string.c                   [type] 1   [path] ..\hardware\u8g2\u8x8_string.c
+[old name] u8x8_u8toa.c                    [type] 1   [path] ..\hardware\u8g2\u8x8_u8toa.c
+[old name] u8x8_u16toa.c                   [type] 1   [path] ..\hardware\u8g2\u8x8_u16toa.c
+[old name] ebtn.c                          [type] 1   [path] ..\hardware\ebtn\ebtn.c
+
+[record region info]
+[load region] LR_IROM1
+	[execution region] ER_IROM1, 0x08000000, 0x00080000, 0x000046E4 [type] 2 [ID] 4
+	[execution region] RW_IRAM1, 0x20000000, 0x0001C000, 0x00000B70 [type] 1 [ID] 2
+	[execution region] RW_IRAM2, 0x2001C000, 0x00004000, 0x00000000 [type] 1 [ID] 3
+-----------------------------------------------------------------------------------------------------------------------------
+                                FILE(s)                               |         RAM (byte)       |       FLASH (byte)       |
+-----------------------------------------------------------------------------------------------------------------------------
+..\hardware\ebtn\ebtn.c():                                            |          40              |        1048              |
+..\app\ebtn_app.c():                                                  |          84              |         292              |
+../Core/Src/gpio.c():                                                 |           0              |         200              |
+../Core/Src/i2c.c():                                                  |          84              |         172              |
+..\app\led_app.c():                                                   |           0              |          12              |
+../Core/Src/main.c():                                                 |           0              |         228              |
+..\hardware\u8g2\mui_u8g2.c():                                        |           0              |           0              |
+..\app\oled_app.c():                                                  |         182              |         388              |
+..\hardware\task_basic\scheduler.c():                                 |          52              |         128              |
+startup_stm32f407xx.s():                                              |        1024              |         428              |
+../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c():                |          12              |         196              |
+../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c():         |           0              |         198              |
+../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c():            |           0              |         178              |
+../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c():           |           0              |         508              |
+../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c():            |           0              |        1506              |
+../Core/Src/stm32f4xx_hal_msp.c():                                    |           0              |          48              |
+../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c():            |           0              |        1472              |
+../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c():           |           0              |        1464              |
+../Core/Src/stm32f4xx_it.c():                                         |           0              |          44              |
+../Core/Src/system_stm32f4xx.c():                                     |           4              |          44              |
+..\hardware\u8g2\u8g2_buffer.c():                                     |           0              |         124              |
+..\hardware\u8g2\u8g2_circle.c():                                     |           0              |         360              |
+..\hardware\u8g2\u8g2_d_memory.c():                                   |        1024              |          12              |
+..\hardware\u8g2\u8g2_d_setup.c():                                    |           0              |          56              |
+..\hardware\u8g2\u8g2_font.c():                                       |           0              |        1418              |
+..\hardware\u8g2\u8g2_fonts.c():                                      |           0              |        1192              |
+..\hardware\u8g2\u8g2_hvline.c():                                     |           0              |         318              |
+..\hardware\u8g2\u8g2_intersection.c():                               |           0              |          90              |
+..\hardware\u8g2\u8g2_ll_hvline.c():                                  |           0              |         144              |
+..\hardware\u8g2\u8g2_setup.c():                                      |           0              |         318              |
+..\hardware\u8g2\u8x8_8x8.c():                                        |           0              |          24              |
+..\hardware\u8g2\u8x8_byte.c():                                       |           0              |          60              |
+..\hardware\u8g2\u8x8_cad.c():                                        |           6              |         432              |
+..\hardware\u8g2\u8x8_d_ssd1306_128x64_noname.c():                    |           0              |         568              |
+..\hardware\u8g2\u8x8_display.c():                                    |           0              |         202              |
+..\hardware\u8g2\u8x8_gpio.c():                                       |           0              |          12              |
+..\hardware\u8g2\u8x8_setup.c():                                      |           0              |          80              |
+..\app\uart_app.c():                                                  |           0              |         184              |
+../Core/Src/usart.c():                                                |         406              |         378              |
+-----------------------------------------------------------------------------------------------------------------------------
+[memory print mode]: 0
+LR_IROM1
+        RAM 1             [0x20000000 | 0x0001C000 (114688)]
+                [zi start] 1   [zi end] 1
+                RW_IRAM1  [0x20000000]|¡ö_________________________________________________| (   2.8 KB / 112.0 KB )   2.6%  
+ 
+        FLASH 1           [0x08000000 | 0x00080000 (524288)]
+                ER_IROM1  [0x08000000]|¡ö_________________________________________________| (  17.7 KB / 512.0 KB )   3.5%  
+ 
+[htm file path] D:\danpianjiruanjian\stm32hal\stm32f407vet6_butnanjian\f407vet6_moban\MDK-ARM\f407vet6_moban.htm
+Maximum Stack Usage =        268 bytes + Unknown(Cycles, Untraceable Function Pointers)
+ 
+=============================================================================================================================
+
+run time: 0.169 s

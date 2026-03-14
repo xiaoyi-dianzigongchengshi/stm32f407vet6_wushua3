@@ -1,0 +1,53 @@
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+      1048          0          0          0         40          0   ebtn.o
+       194          0         14         84          0          0   ebtn_app.o
+       200          0          0          0          0          0   gpio.o
+       172          0          0          0         84          0   i2c.o
+        12          0          0          0          0          0   led_app.o
+       228          0          0          0          0          0   main.o
+         0          0          0          0          0          0   mui_u8g2.o
+       386          0          0          2        180          0   oled_app.o
+        76          0          0         52          0          0   scheduler.o
+        36          0        392          0       1024          0   startup_stm32f407xx.o
+       184          0          0         12          0          0   stm32f4xx_hal.o
+       198          0          0          0          0          0   stm32f4xx_hal_cortex.o
+       178          0          0          0          0          0   stm32f4xx_hal_dma.o
+       508          0          0          0          0          0   stm32f4xx_hal_gpio.o
+      1506          0          0          0          0          0   stm32f4xx_hal_i2c.o
+        48          0          0          0          0          0   stm32f4xx_hal_msp.o
+      1472          0          0          0          0          0   stm32f4xx_hal_rcc.o
+      1464          0          0          0          0          0   stm32f4xx_hal_uart.o
+        44          0          0          0          0          0   stm32f4xx_it.o
+        16          0         24          4          0          0   system_stm32f4xx.o
+       124          0          0          0          0          0   u8g2_buffer.o
+       360          0          0          0          0          0   u8g2_circle.o
+        12          0          0          0       1024          0   u8g2_d_memory.o
+        56          0          0          0          0          0   u8g2_d_setup.o
+      1418          0          0          0          0          0   u8g2_font.o
+         0          0       1192          0          0          0   u8g2_fonts.o
+       318          0          0          0          0          0   u8g2_hvline.o
+        90          0          0          0          0          0   u8g2_intersection.o
+       144          0          0          0          0          0   u8g2_ll_hvline.o
+       306          0         12          0          0          0   u8g2_setup.o
+        24          0          0          0          0          0   u8x8_8x8.o
+        60          0          0          0          0          0   u8x8_byte.o
+       426          0          0          6          0          0   u8x8_cad.o
+       292          0        276          0          0          0   u8x8_d_ssd1306_128x64_noname.o
+       202          0          0          0          0          0   u8x8_display.o
+        12          0          0          0          0          0   u8x8_gpio.o
+        80          0          0          0          0          0   u8x8_setup.o
+       184          0          0          0          0          0   uart_app.o
+       372          0          0          6        400          0   usart.o
+Object Totals
+
+Memory Map of the image
+
+	Load Region LR_IROM1 
+
+		Execution Region ER_IROM1 (Exec base: 0x08000000, Size: 0x000046E4, Max: 0x00080000, END)
+
+		Execution Region RW_IRAM1 (Exec base: 0x20000000, Size: 0x00000B70, Max: 0x0001C000, END)
+
+		Execution Region RW_IRAM2 (Exec base: 0x2001C000, Size: 0x00000000, Max: 0x00004000, END)
+
+Image component sizes
